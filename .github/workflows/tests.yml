@@ -67,7 +67,8 @@ jobs:
           spec.loader.exec_module(module)
 
           tools = module.CORE_TOOLS
-          assert len(tools) == 7, tools
+          assert len(tools) == 8, tools
+          assert "mimic_export_n8n" in tools, tools
           assert callable(module.register)
           print("loaded mimic, tools:", sorted(tools))
           PY

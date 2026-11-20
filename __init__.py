@@ -4,7 +4,7 @@ Registering this plugin does three things:
 
 1. every stored macro is re-registered as its own live tool (``mimic_<name>``),
    so a workflow learned yesterday is a first-class tool today;
-2. the core tools are registered (record, run, list, show, heal, delete);
+2. the core tools are registered (record, run, list, show, heal, delete, export_n8n);
 3. a companion skill is published so the agent knows *when* to reach for a
    recorded macro instead of driving the site by hand again.
 

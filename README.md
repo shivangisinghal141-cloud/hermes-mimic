@@ -131,6 +131,7 @@ counted in the run report (`llm_calls`, `heals`, `usage`).
 | `mimic_show` | full macro, selector ladders, repair history, file path |
 | `mimic_heal` | re-check / force re-ground one step against the live site |
 | `mimic_delete` | remove a macro's data file (requires `confirm=true`) |
+| `mimic_export_n8n` | export macro as an importable n8n workflow JSON file |
 
 Every learned macro also becomes its own tool with a generated schema, so the model can call
 `mimic_invoice_entry(customer=..., rows=[...])` directly.

@@ -12,6 +12,7 @@ CORE_TOOLS = {
     "mimic_show",
     "mimic_heal",
     "mimic_delete",
+    "mimic_export_n8n",
 }
 
 
@@ -160,7 +161,7 @@ def test_handlers_never_raise(data_dir):
         payload = json.loads(entry["handler"]({}))
         assert "ok" in payload, name
     # a caller with no arguments gets a clean refusal, not a traceback
-    for name in ("mimic_run", "mimic_show", "mimic_heal", "mimic_delete", "mimic_record_start"):
+    for name in ("mimic_run", "mimic_show", "mimic_heal", "mimic_delete", "mimic_record_start", "mimic_export_n8n"):
         payload = json.loads(ctx.tools[name]["handler"]({}))
         assert payload["ok"] is False, name
         assert payload["error"], name
